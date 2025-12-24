@@ -1,0 +1,5 @@
+Retrieval-Augmented Generation (RAG) is an approach to building LLM applications where a language model is tightly combined with an external retrieval system so that answers are generated using both the model’s learned parameters and relevant documents fetched at query time.
+Instead of relying only on what the model “remembers” from its pretraining data, a RAG pipeline first converts a collection of documents (like PDFs, web pages, or database entries) into vector embeddings and stores them in a vector database; when a user asks a question, the system embeds the query, performs a similarity search to retrieve the most semantically relevant chunks, and then passes these chunks along with the original query as context in the prompt to the LLM.
+Because the model now sees up‑to‑date, domain‑specific text at inference time, it can ground its responses in real sources, which significantly reduces hallucinations, improves factual accuracy, and lets developers incorporate private or continuously changing knowledge (such as company documents or recent regulations) without retraining or fine‑tuning the base model.
+
+.

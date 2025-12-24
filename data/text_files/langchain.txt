@@ -1,0 +1,5 @@
+LangChain is an open‑source framework that makes it easier to build applications powered by large language models by providing ready‑made components for prompts, chaining steps, connecting to data sources, and orchestrating complex workflows.
+At its core, LangChain lets developers “chain” together multiple operations—such as text splitting, retrieval from a vector database, calling one or more LLMs, adding memory, and formatting outputs—into a single pipeline that runs from a user’s query to the final answer.
+This modular design, implemented as chains, tools, and agents, allows rapid development of things like chatbots, RAG systems, document question‑answering apps, and code assistants, while hiding much of the boilerplate around API calls, prompt templates, and integration with external systems such as databases, search APIs, or file stores.
+```
+.
