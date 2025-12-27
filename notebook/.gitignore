@@ -1,0 +1,41 @@
+# Environment variables (API keys)
+.env
+**/.env
+notebook/.env
+data/.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Vector stores / databases
+chroma_db/
+.chroma/
+*.db
+faiss_index/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Large data files (optional)
+*.pdf
+*.csv
+data/
+        
